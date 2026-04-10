@@ -1,0 +1,42 @@
+SECTION B - PART III: Pseudocode and Planning
+
+What is pseudocode?
+
+It's plain English that describes what your program should do. Not Python code, not any code - just written logic. It's like planning before building.
+
+Why write it first?
+When you write pseudocode, you work out how the program should behave without worrying about syntax errors or Python rules. You can focus on the actual logic. If you jump straight to code, you might miss steps or get confused about what you're doing.
+
+Pseudocode for the validation loop:
+
+    START
+    
+    set valid = false
+    
+    WHILE valid is false
+        ask user for a mark
+        get the value
+        
+        TRY
+            convert it to a number
+            check if it's between 0 and 100
+            
+            IF it is
+                print "Mark recorded"
+                set valid = true
+            ELSE
+                print "Invalid"
+            END IF
+            
+        IF conversion fails
+            print "That's not a number"
+        END TRY
+    
+    END WHILE
+    
+    print "Done"
+    END
+
+See? This is clear and focuses on logic. No Python keywords. You could translate this into any language. Once you have this plan, writing the actual Python code is just converting it to Python syntax.
+
+That's computational thinking - breaking down the problem before you code.

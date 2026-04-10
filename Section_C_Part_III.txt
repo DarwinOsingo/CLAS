@@ -1,0 +1,28 @@
+SECTION C - PART III: Parameters vs Arguments
+
+These two terms confuse a lot of people, but it's simple:
+
+Parameters are the blanks in the function definition.
+Arguments are the actual values you put in when you call it.
+
+In calculate_bmi:
+
+    def calculate_bmi(weight_kg, height_m):
+                      ^^^^^^^^^^  ^^^^^^^^
+                      These are PARAMETERS
+
+When you call it:
+
+    bmi = calculate_bmi(70, 1.75)
+                        ^^  ^^^^
+                        These are ARGUMENTS
+
+So weight_kg and height_m are the placeholder names. 70 and 1.75 are the actual numbers you're passing in.
+
+You can call the function with different arguments each time:
+
+    bmi1 = calculate_bmi(70, 1.75)    # These arguments
+    bmi2 = calculate_bmi(85, 1.80)    # Totally different arguments
+    bmi3 = calculate_bmi(60, 1.65)    # Also different
+
+Same parameters, different arguments each time. The parameters are the template, arguments are the data.

@@ -1,0 +1,16 @@
+SECTION A - PART IV: What is Inheritance?
+
+Inheritance lets you create a new class based on an existing class. The new class (child) inherits all the properties and methods from the original class (parent).
+
+Real-World Example:
+Every dog is an animal. So a Dog class should inherit from an Animal class. All dogs share animal characteristics like moving and making sounds, but dogs do their own thing - they bark specifically.
+
+In the code:
+- Animal is the parent with basic behaviors: speak() and move()
+- Dog is the child. It gets everything from Animal
+- Dog changes the speak() method to bark ("Woof!") - this is called overriding
+- Dog adds fetch(), which only dogs do
+- Dog still uses the move() method from Animal without changing it
+
+Why use inheritance?
+You don't have to write the same code twice. If you had Pet, Cat, Bird, they all could inherit from Animal and get the basic stuff without repeating yourself. Then each just adds its own special behavior.

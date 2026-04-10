@@ -1,0 +1,17 @@
+SECTION B - PART II: What Error Happens with Text Input?
+
+If someone types 'eighty' instead of 80, you get a ValueError.
+
+Why? Because int() converts strings to numbers, but it only works on number strings like '80'. You can't convert the word 'eighty' to a number - Python doesn't understand English.
+
+How to fix it?
+Use a try-except block. Try to convert the input to an integer. If it fails (because they typed text), catch the ValueError and ask them again.
+
+    try:
+        mark = int(input("Enter a mark: "))
+    except ValueError:
+        print("Invalid. Enter a number.")
+
+This way, the program doesn't crash. It just tells the user to try again. The loop keeps asking until they enter an actual number.
+
+That's what the Section_B.py program does - it wraps everything in a try-except, so any non-numeric input gets caught and the user gets a friendly message.

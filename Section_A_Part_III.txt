@@ -1,0 +1,20 @@
+SECTION A - PART III: Why Ordering Matters in if-elif-else
+
+What would happen if we put score >= 60 before score >= 90?
+
+Basically, it would break everything. Let me show you why.
+
+If a score is 95, the code would check:
+1. Is score >= 90? We're good, assign 'A'
+2. Stop checking the rest
+
+But if we put score >= 60 first and someone gets a 95:
+1. Is score >= 60? YES! So it assigns 'D' and stops
+2. It never even gets to check if it's 90 or above
+3. Your student with a 95 just got an 'F'... wait no, a 'D'. Still wrong.
+
+The order matters because Python checks conditions top-to-bottom and stops at the first match. Once one condition is true, it skips everything else below.
+
+So we have to put the most specific (highest) scores first. Start with 90+, then 80+, then 70+, and so on. This way, a 95 gets caught by the 90+ condition before it gets caught by the 60+ condition.
+
+Think of it like filters. You want the tightest filter first, or stuff will slip through the wrong one.

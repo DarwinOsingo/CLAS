@@ -1,0 +1,14 @@
+SECTION A - PART V: Polymorphism Explained
+
+Polymorphism means "many forms." It's when different objects can use the same method even though they do it differently.
+
+Here's the idea: Instead of checking what type of object you have, just ask "Can you do this thing?" If they can, you use it.
+
+In our example, process_shape() takes any object that has calculate_area() and get_description(). It doesn't check if it's a Circle or Rectangle - it just calls those methods.
+
+Why is that useful?
+Circle calculates area one way (π × r²). Rectangle calculates area another way (width × height). But process_shape() doesn't care how. It just calls the methods and they work.
+
+If you later add a Triangle class with the same methods, process_shape() works without any changes. You didn't have to modify the function at all.
+
+That's the power of polymorphism - you write flexible code that works with new types without editing the original function. No isinstance() checks, no if-else statements checking the type. Just "can you do this?" and go.
